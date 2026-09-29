@@ -3,7 +3,11 @@ layout: default
 title: Events
 ---
 <div class="timeline">
-  
+  <div class="timeline-entry">
+    <span class="timeline-date">Sept 29 2026</span>
+    <h3>HTB 0x26</h3>
+    <p>Breaking Bad Routers by https://mrbruh.com/ </p>
+  </div>
    <div class="timeline-entry">
     <span class="timeline-date">Sept 09 2026</span>
     <h3>Bastion Security - Adversary emulation</h3>
